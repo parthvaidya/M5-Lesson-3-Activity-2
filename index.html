@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>Multiply every element in the array with 15:</p>
+
+<p id="product_value"></p>
+
+<script>
+var numbers = [30, 61, 21, 95, 15, 45, 78, 12, 56, 89];
+
+function myFunction(num) {
+  return num * 15;
+}
+
+var newarray = numbers.map(myFunction);
+
+document.getElementById("product_value").innerHTML = newarray;
+</script>
+
+</body>
+</html>
